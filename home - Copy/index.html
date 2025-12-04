@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Attendance - Home</title>
+<link rel="stylesheet" href="ahmed.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <h2 class="university-name">Assiut University of Technology</h2>
+</nav>
+
+<!-- WELCOME CARD -->
+<div class="welcome-card">
+  <h1>Welcome to Smart Attendance System</h1>
+  <div class="panel-container">
+    <div class="card panel" id="studentPanel">
+      <h2>Student</h2>
+      <p>Register and track attendance</p>
+      <button class="open-btn" data-target="studentPopup">Student</button>
+    </div>
+    <div class="card panel" id="doctorPanel">
+      <h2>Doctor</h2>
+      <p>Create account or Login</p>
+      <button class="open-btn" data-target="doctorChoicePopup">Doctor</button>
+    </div>
+  </div>
+</div>
+
+<!-- STUDENT FORM POPUP -->
+<div class="popup" id="studentPopup">
+  <div class="popup-card">
+    <h3>Student Registration</h3>
+    <label>Student ID</label>
+    <input type="text" id="studentID" placeholder="">
+    <label>Password</label>
+    <input type="text" id="studentPass" placeholder="">
+    <label>Group</label>
+    <input type="text" id="studentGroup" placeholder="Your Group">
+    <button id="regStudent">Register</button>
+    <button class="close">Cancel</button>
+  </div>
+</div>
+
+<!-- DOCTOR CHOICE POPUP -->
+<div class="popup" id="doctorChoicePopup">
+  <div class="popup-card">
+    <h3>Doctor</h3>
+    <button id="createDoctorBtn">Create Account</button>
+    <button id="loginDoctorBtn">Login</button>
+    <button class="close">Cancel</button>
+  </div>
+</div>
+
+<!-- DOCTOR REGISTER POPUP -->
+<div class="popup" id="doctorPopup">
+  <div class="popup-card">
+    <h3>Create Doctor Account</h3>
+    <label>Name</label>
+    <input type="text" id="docName" placeholder="Your Name">
+    <label>Email</label>
+    <input type="email" id="docEmail" placeholder="Your Email">
+    <label>Password</label>
+    <input type="password" id="docPass" placeholder="Password">
+    <button id="regDoctor">Register</button>
+    <button class="close">Cancel</button>
+  </div>
+</div>
+
+<!-- DOCTOR LOGIN POPUP -->
+<div class="popup" id="doctorLoginPopup">
+  <div class="popup-card">
+    <h3>Doctor Login</h3>
+    <label>Email</label>
+    <input type="email" id="loginEmail" placeholder="Email">
+    <label>Password</label>
+    <input type="password" id="loginPass" placeholder="Password">
+    <button id="loginDoctor">Login</button>
+    <button class="close">Cancel</button>
+  </div>
+</div>
+
+<script src="ahmed.java"></script>
+</body>
+</html>
